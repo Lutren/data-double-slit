@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-double-slit"
+version = "0.1.0"
+description = "Quantum-inspired data interference simulator for Python"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8"]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.urls]
+Homepage = "https://github.com/Lutren/data-double-slit"
+Repository = "https://github.com/Lutren/data-double-slit"
+Issues = "https://github.com/Lutren/data-double-slit/issues"
+
+[tool.setuptools]
+py-modules = ["datadoubleslit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
